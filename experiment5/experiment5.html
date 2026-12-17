@@ -1,48 +1,85 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Student Registration Form</title>
 </head>
 <body>
-    <fieldset>
-        <center><h2><b>Hotel Room Booking Form</b></h2></center>
-        <form>
-            <center>
-            <label for="name">Full Name:</label>
-            <input type="text" name="name" id="name" placeholder="Enter your name"><br><br>
+    <h2 align="center">Student Registration Form</h2>
+    <hr>
 
-            <label for="email">Email:</label>
-            <input type="email" name="email" id="email" placeholder="Enter your email"><br><br>
+    <form action="./response.html" method="post">
+        <label for="name">Full Name: </label>
+        <input type="text"
+               id="name"
+               name="fullname"
+               placeholder="Enter your full name"
+               minlength="5"
+               maxlength="15"
+               required>
+        <br><br>
 
-            <label for="phone">Phone:</label>
-            <input type="tel" name="phone" id="phone" placeholder="Enter Your Number"><br><br>
+        <label for="email">Email:</label>
+        <input type="email"
+               id="email"
+               name="email"
+               placeholder="Enter valid email address"
+               required>
+        <br><br>
 
-            <label for="checkin">Check-in Date:</label>
-            <input type="date" name="checkin" id="checkin"><br><br>
+        <label for="password">Password: </label>
+        <input type="password"
+               id="password"
+               name="password"
+               placeholder="Enter password"
+               required>
+        <br><br>
 
-            <label for="checkout">Check-out Date:</label>
-            <input type="date" name="checkout" id="checkout"><br><br>
+        <label>Gender: </label>
+        <input type="radio" id="male" name="gender" value="Male" required>
+        <label for="male">Male</label>
 
-            <label for="roomtype">Room Type:</label>
-            <select name="roomtype" id="roomtype">
-                <option value="">Select Room Type</option>
-                <option value="single">Single Room</option>
-                <option value="double">Double Room</option>
-                <option value="suite">Suite</option>
-            </select><br><br>
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
 
-            <label for="guests">Number of Guests:</label>
-            <input type="number" name="guests" id="guests"><br><br>
-            
-            <label for="requests">Special Requests:</label><br>
-            <textarea name="requests" id="requests" ></textarea><br><br>
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+        <br><br>
 
-            <input type="submit" value="Book Now">
-            <input type="reset" value="Reset Form">
-            </center>
-        </form>
-    </fieldset>
+        <label for="course">Course: </label>
+        <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="CSE">CSE</option>
+            <option value="AIML">CSE (AI & ML) </option>
+            <option value="IT">Information Technology</option>
+            <option value="ECE">ECE</option>
+        </select>
+        <br><br>
+
+        <label for="contact">Contact No:</label>
+        <input type="tel"
+               id="contact"
+               name="contact"
+               placeholder="Enter phone number"
+               pattern="[0-9]{10}"
+               title="Enter a 10-digit phone number"
+               required>
+        <br><br>
+
+        <label for="address">Address:</label>
+        <br>
+        <textarea id="address"
+                  name="address"
+                  rows="4"
+                  cols="30"
+                  placeholder="Enter your address"
+                  required></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+    </form>
+
+    <hr>
+    <p align="center">&copy; 2026 Student Registration Portal</p>
 </body>
 </html>
