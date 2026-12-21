@@ -2,7 +2,7 @@
      display: grid;
      height: 800px;
      width: 100px;
-     border: 1px solid #06000000;
+     border: 1px solid #0600000;
     grid-template-columns: repeat(3, 1fr);
  }
 
